@@ -1,0 +1,9 @@
+.alert-danger{
+    text-align: center;
+    color: red;
+}
+
+.alert-success{
+    text-align: center;
+    color: green;
+}
